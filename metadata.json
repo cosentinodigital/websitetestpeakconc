@@ -1,0 +1,8 @@
+
+{
+  "name": "Peak Concrete Forming Inc.",
+  "description": "A high-conversion landing page for a premier concrete construction company, featuring service showcases, a portfolio gallery, and an AI-powered project consultation assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
